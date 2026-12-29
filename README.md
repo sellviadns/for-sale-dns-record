@@ -80,8 +80,9 @@ The records are invisible to someone who types the domain into a browser. You ca
 | Type | Name | Value |
 |---|---|---|
 | A | `@` | `91.99.148.64` |
+| AAAA (optional, for IPv6) | `@` | `2a01:4f8:c014:d22c::1` |
 
-Remove other `A`, `AAAA` and `CNAME` records on `@`. This replaces the website that is on the domain now. sellviaDNS accepts only `mailto:` as contact, to prevent phishing.
+Remove `A`, `AAAA` and `CNAME` records on `@` that point elsewhere. This replaces the website that is on the domain now. sellviaDNS accepts only `mailto:` as contact, to prevent phishing.
 
 ## About
 
